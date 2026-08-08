@@ -85,10 +85,9 @@ npx skills remove shit-paper-writer
 ```
 
 ```markdown
-[![skills.sh](https://skills.sh/b/OWNER/shit-paper-writer)](https://skills.sh/OWNER/shit-paper-writer)
+[![skills.sh](https://skills.sh/b/zhao0335/shit-paper-writer)](https://skills.sh/zhao0335/shit-paper-writer)
 ```
 
-把 `OWNER` 替换为 GitHub 用户名或组织名。
 
 ## Integrity
 
