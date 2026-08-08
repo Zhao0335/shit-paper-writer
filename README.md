@@ -84,9 +84,9 @@ npx skills update shit-paper-writer
 npx skills remove shit-paper-writer
 ```
 
-```markdown
+
 [![skills.sh](https://skills.sh/b/zhao0335/shit-paper-writer)](https://skills.sh/zhao0335/shit-paper-writer)
-```
+
 
 
 ## Integrity
