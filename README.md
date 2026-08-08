@@ -36,60 +36,9 @@
 ### 直接安装
 
 ```bash
-npx skills add <github-user>/shit-paper-writer
+npx skills add zhao0335/shit-paper-writer
 ```
 
-例如仓库发布后，如果 GitHub 用户名是 `alice`：
-
-```bash
-npx skills add alice/shit-paper-writer
-```
-
-### 安装到 Codex
-
-```bash
-npx skills add <github-user>/shit-paper-writer -g -a codex
-```
-
-### 安装到 Claude Code
-
-```bash
-npx skills add <github-user>/shit-paper-writer -g -a claude-code
-```
-
-### 先确认仓库能被识别
-
-```bash
-npx skills add <github-user>/shit-paper-writer --list
-```
-
-应看到：
-
-```text
-shit-paper-writer
-```
-
-### 不安装，临时使用
-
-```bash
-npx skills use <github-user>/shit-paper-writer@shit-paper-writer
-```
-
-## 使用示例
-
-```text
-Use the shit-paper-writer skill.
-We have real experiment results for DongShiLM.
-Draft the Results and Discussion sections without inventing any values.
-Target strong / 构石-level S.H.I.T flavor.
-```
-
-或者：
-
-```text
-使用 shit-paper-writer skill，以 audit 模式检查这篇论文。
-重点检查：是否太像普通论文、是否笑点过密、方法与研究对象是否真的匹配、是否有伪造实验数据。
-```
 
 更多示例见 [`examples/USAGE.md`](examples/USAGE.md)。
 
@@ -134,10 +83,6 @@ OK: shit-paper-writer
 npx skills update shit-paper-writer
 npx skills remove shit-paper-writer
 ```
-
-## 发布到 skills.sh
-
-`skills.sh` 的排行榜/目录数据来自 `skills` CLI 的匿名安装遥测。仓库公开后，用户通过 CLI 安装即可进入其生态统计。你也可以在 README 中加入安装量 Badge：
 
 ```markdown
 [![skills.sh](https://skills.sh/b/OWNER/shit-paper-writer)](https://skills.sh/OWNER/shit-paper-writer)
